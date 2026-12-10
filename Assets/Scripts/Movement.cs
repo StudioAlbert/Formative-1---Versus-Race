@@ -51,8 +51,5 @@ public class Movement : MonoBehaviour
             transform.Rotate(Vector3.up * (_turnDirection * _rotationSpeed * Time.deltaTime));
         }
         
-        // transform.Rotate(Vector3.up * _speed * Time.deltaTime); 
-        
-        
     }
 }
