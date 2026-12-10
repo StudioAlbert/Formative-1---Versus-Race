@@ -1,6 +1,5 @@
 # VERSUS RACE
 ## Workshop copy
----
 
 ## Boost architecture
 
